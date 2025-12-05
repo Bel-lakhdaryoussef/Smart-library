@@ -1,0 +1,293 @@
+/* Livres Bibliothécaire - Design from rfte */
+.livres-container-rfte {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.livres-loading-rfte {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+.livres-header-rfte {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.livres-title-rfte {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 0.5rem;
+}
+
+.livres-subtitle-rfte {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.livres-error-rfte {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #fecaca;
+}
+
+.livres-search-rfte {
+  margin-bottom: 1rem;
+}
+
+.livres-search-wrapper-rfte {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.livres-search-icon-rfte {
+  position: absolute;
+  left: 1rem;
+  font-size: 1.25rem;
+  color: #9ca3af;
+  z-index: 1;
+}
+
+.livres-search-input-rfte {
+  width: 100%;
+  padding: 0.875rem 1rem 0.875rem 3rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  transition: all 0.15s;
+  outline: none;
+}
+
+.livres-search-input-rfte:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.livres-search-input-rfte::placeholder {
+  color: #9ca3af;
+}
+
+.livres-stats-rfte {
+  margin-bottom: 1rem;
+}
+
+.livres-stats-text-rfte {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.livres-table-container-rfte {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #f3f4f6;
+  overflow: hidden;
+}
+
+.livres-table-rfte {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.livres-table-rfte thead {
+  background: #f9fafb;
+}
+
+.livres-table-rfte th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.livres-table-rfte td {
+  padding: 1rem;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 0.875rem;
+  color: #1f2937;
+}
+
+.livres-table-rfte tbody tr:hover {
+  background: #f9fafb;
+}
+
+.livres-table-rfte tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.livres-id-rfte {
+  font-weight: 600;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.livres-image-cell-rfte {
+  width: 80px;
+  position: relative;
+}
+
+.livres-image-rfte {
+  width: 60px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 0.375rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.livres-image-rfte:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.livres-image-placeholder-rfte {
+  width: 60px;
+  height: 80px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 0.375rem;
+  font-size: 1.5rem;
+  color: white;
+  opacity: 0.7;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.livres-image-placeholder-rfte.show {
+  display: flex;
+}
+
+.livres-titre-rfte {
+  max-width: 300px;
+}
+
+.livres-titre-rfte strong {
+  display: block;
+  color: #1f2937;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.livres-description-rfte {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.livres-auteur-rfte {
+  color: #4b5563;
+}
+
+.livres-isbn-rfte {
+  font-family: monospace;
+  font-size: 0.8125rem;
+  color: #6b7280;
+}
+
+.livres-quantite-rfte {
+  text-align: center;
+}
+
+.livres-quantite-badge-rfte {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.livres-quantite-available-rfte {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.livres-quantite-out-rfte {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.livres-disponible-rfte {
+  text-align: center;
+}
+
+.livres-status-available-rfte {
+  color: #059669;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.livres-status-out-rfte {
+  color: #dc2626;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.livres-numerique-rfte {
+  text-align: center;
+}
+
+.livres-status-yes-rfte {
+  color: #059669;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.livres-status-no-rfte {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.livres-empty-rfte {
+  text-align: center;
+  padding: 3rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+@media (max-width: 1024px) {
+  .livres-table-container-rfte {
+    overflow-x: auto;
+  }
+
+  .livres-table-rfte {
+    min-width: 800px;
+  }
+}
+
+
+
+
+

@@ -1,0 +1,18 @@
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile-field label {
+  display: block;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.profile-field p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+

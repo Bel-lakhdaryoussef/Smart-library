@@ -1,0 +1,213 @@
+/* Login Page - Design from rfte */
+.login-rfte {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9fafb;
+  padding: 1rem;
+}
+
+.login-card-rfte {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 28rem;
+  border: 1px solid #f3f4f6;
+}
+
+.login-back-link-wrapper-rfte {
+  margin-bottom: 1.5rem;
+}
+
+.login-back-link-rfte {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #6b7280;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: color 0.15s;
+}
+
+.login-back-link-rfte:hover {
+  color: #1f2937;
+}
+
+.login-header-rfte {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-icon-wrapper-rfte {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.login-icon-rfte {
+  width: 4rem;
+  height: 4rem;
+  background: #2563eb;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.login-title-rfte {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 0.5rem;
+}
+
+.login-subtitle-rfte {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.login-error-rfte {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  border: 1px solid #fecaca;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  animation: pulse 2s infinite;
+}
+
+.login-resend-verification-btn-rfte {
+  width: 100%;
+  padding: 0.625rem 1rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.login-resend-verification-btn-rfte:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.3);
+}
+
+.login-resend-verification-btn-rfte:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.login-form-rfte {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.login-label-rfte {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #374151;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.login-input-wrapper-rfte {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-input-icon-rfte {
+  position: absolute;
+  left: 0.75rem;
+  font-size: 1.125rem;
+  color: #9ca3af;
+  z-index: 1;
+}
+
+.login-input-rfte {
+  width: 100%;
+  padding-left: 2.5rem;
+  padding-right: 1rem;
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+  transition: all 0.15s;
+  outline: none;
+}
+
+.login-input-rfte:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.login-input-rfte::placeholder {
+  color: #9ca3af;
+}
+
+.login-btn-rfte {
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  padding: 0.875rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: all 0.15s;
+  margin-top: 0.5rem;
+}
+
+.login-btn-rfte:hover:not(.login-btn-disabled-rfte) {
+  background: #1d4ed8;
+}
+
+.login-btn-disabled-rfte {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-footer-rfte {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 1rem;
+}
+
+.login-link-rfte {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-link-rfte:hover {
+  text-decoration: underline;
+}

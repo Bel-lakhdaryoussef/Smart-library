@@ -1,0 +1,185 @@
+/* Layout - Design from rfte */
+.layout-rfte {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+.sidebar-rfte {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 16rem;
+  background: #111827;
+  color: white;
+  flex-shrink: 0;
+}
+
+.sidebar-header-rfte {
+  padding: 1.5rem;
+  border-bottom: 1px solid #1f2937;
+}
+
+.sidebar-logo-rfte {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.sidebar-logo-icon-rfte {
+  color: #3b82f6;
+  font-size: 1.5rem;
+}
+
+.sidebar-subtitle-rfte {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 0.25rem;
+  text-transform: capitalize;
+}
+
+.sidebar-nav-rfte {
+  flex: 1;
+  padding: 1.5rem 0.75rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sidebar-nav-item-rfte {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.15s;
+  color: #d1d5db;
+}
+
+.sidebar-nav-item-rfte:hover {
+  background: #1f2937;
+  color: white;
+}
+
+.sidebar-nav-active-rfte {
+  background: #2563eb;
+  color: white;
+}
+
+.sidebar-nav-icon-rfte {
+  font-size: 1.25rem;
+  width: 1.25rem;
+  text-align: center;
+}
+
+.sidebar-nav-label-rfte {
+  font-weight: 500;
+}
+
+.sidebar-footer-rfte {
+  padding: 1rem;
+  border-top: 1px solid #1f2937;
+}
+
+.sidebar-user-rfte {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar-avatar-rfte {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.sidebar-user-info-rfte {
+  overflow: hidden;
+  flex: 1;
+}
+
+.sidebar-user-name-rfte {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-user-email-rfte {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-logout-rfte {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  color: #f87171;
+  background: transparent;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-size: 0.875rem;
+}
+
+.sidebar-logout-rfte:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.sidebar-logout-icon-rfte {
+  font-size: 1.125rem;
+}
+
+.main-rfte {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.main-rfte > * {
+  padding: 2rem;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .sidebar-rfte {
+    transform: translateX(-100%);
+    transition: transform 0.3s;
+    position: fixed;
+    z-index: 1000;
+    height: 100vh;
+  }
+
+  .sidebar-rfte.open {
+    transform: translateX(0);
+  }
+
+  .main-rfte {
+    margin-left: 0;
+  }
+}

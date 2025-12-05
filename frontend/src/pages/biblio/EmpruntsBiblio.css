@@ -1,0 +1,172 @@
+.badge-en_attente_retour {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge-en_cours {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-retourne {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.badge-retard {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.modal-header h2 {
+  margin: 0;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:hover {
+  color: #000;
+}
+
+.modal-body {
+  text-align: left;
+}
+
+/* Styles pour le modal de résultat de scan */
+.scan-result-success {
+  font-size: 1.1rem;
+}
+
+.scan-result-section {
+  padding: 1.25rem;
+}
+
+.scan-result-icon {
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+}
+
+.scan-result-title {
+  font-size: 1.1rem;
+}
+
+.scan-result-info-box {
+  padding: 0.75rem;
+}
+
+.scan-result-label {
+  font-size: 0.85rem;
+}
+
+.scan-result-value {
+  font-size: 1rem;
+}
+
+.scan-result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+/* Responsive Mobile */
+@media (max-width: 640px) {
+  .modal-content {
+    width: 95%;
+    padding: 1rem;
+    max-height: 95vh;
+    margin: 0.5rem;
+    border-radius: 12px;
+  }
+
+  .modal-header h2 {
+    font-size: 1rem;
+  }
+
+  .modal-close {
+    font-size: 1.5rem;
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Sections responsive */
+  .scan-result-success {
+    font-size: 0.95rem !important;
+    padding: 1rem !important;
+  }
+
+  .scan-result-section {
+    padding: 1rem !important;
+  }
+
+  .scan-result-icon {
+    width: 35px !important;
+    height: 35px !important;
+    font-size: 1.2rem !important;
+  }
+
+  .scan-result-title {
+    font-size: 0.95rem !important;
+  }
+
+  .scan-result-info-box {
+    padding: 0.6rem !important;
+  }
+
+  .scan-result-label {
+    font-size: 0.75rem !important;
+  }
+
+  .scan-result-value {
+    font-size: 0.9rem !important;
+  }
+
+  .scan-result-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+

@@ -1,0 +1,311 @@
+/* Register Page - Design from rfte */
+.register-rfte {
+  min-height: 100vh;
+  display: flex;
+}
+
+.register-left-rfte {
+  display: none;
+  width: 50%;
+  background: #2563eb;
+  position: relative;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 1024px) {
+  .register-left-rfte {
+    display: flex;
+  }
+}
+
+.register-overlay-rfte {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom right, #2563eb, #1e3a8a);
+  opacity: 0.9;
+  z-index: 10;
+}
+
+.register-overlay-rfte::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+  opacity: 0.3;
+  filter: blur(2px);
+}
+
+.register-panel-content-rfte {
+  position: relative;
+  z-index: 20;
+  text-align: center;
+  color: white;
+  padding: 3rem;
+  max-width: 500px;
+}
+
+.register-panel-title-rfte {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.register-panel-subtitle-rfte {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0;
+}
+
+.register-right-rfte {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #f9fafb;
+}
+
+@media (min-width: 1024px) {
+  .register-right-rfte {
+    width: 50%;
+  }
+}
+
+.register-form-container-rfte {
+  max-width: 28rem;
+  width: 100%;
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6;
+}
+
+.register-back-link-rfte {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #6b7280;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  transition: color 0.15s;
+}
+
+.register-back-link-rfte:hover {
+  color: #1f2937;
+}
+
+.register-header-rfte {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.register-icon-small-rfte {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.register-title-rfte {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 0.25rem;
+}
+
+.register-subtitle-rfte {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.register-error-rfte {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  border: 1px solid #fecaca;
+  margin-bottom: 1.5rem;
+}
+
+.register-success-rfte {
+  background: #d1fae5;
+  color: #059669;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  border: 1px solid #a7f3d0;
+  margin-bottom: 1.5rem;
+}
+
+.register-verification-link-rfte {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #eff6ff;
+  border-radius: 0.5rem;
+  border: 1px solid #3b82f6;
+  text-align: left;
+}
+
+.register-verification-label-rfte {
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  color: #1e40af;
+  font-size: 0.875rem;
+}
+
+.register-verification-url-rfte {
+  color: #2563eb;
+  text-decoration: underline;
+  word-break: break-all;
+  display: block;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.register-verification-url-rfte:hover {
+  color: #1d4ed8;
+}
+
+.register-form-rfte {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.register-label-rfte {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #374151;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.register-input-wrapper-rfte {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.register-input-icon-rfte {
+  position: absolute;
+  left: 0.75rem;
+  font-size: 1.125rem;
+  color: #9ca3af;
+  z-index: 1;
+}
+
+.register-input-rfte {
+  width: 100%;
+  padding-left: 2.5rem;
+  padding-right: 1rem;
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+  transition: all 0.15s;
+  outline: none;
+}
+
+.register-input-rfte:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.register-input-rfte::placeholder {
+  color: #9ca3af;
+}
+
+.register-grid-rfte {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.register-select-rfte {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+  transition: all 0.15s;
+  outline: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239ca3af' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+}
+
+.register-select-rfte:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.register-filiere-disabled-rfte {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.5;
+}
+
+.register-filiere-text-rfte {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.register-btn-rfte {
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  padding: 0.875rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: all 0.15s;
+  margin-top: 1.5rem;
+}
+
+.register-btn-rfte:hover:not(.register-btn-disabled-rfte) {
+  background: #1d4ed8;
+}
+
+.register-btn-disabled-rfte {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.register-footer-rfte {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 1.5rem;
+}
+
+.register-link-rfte {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-link-rfte:hover {
+  text-decoration: underline;
+}
